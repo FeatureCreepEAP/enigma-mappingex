@@ -41,9 +41,11 @@ import cuchaz.enigma.utils.validation.ValidationContext;
 
 import javax.annotation.Nullable;
 import javax.swing.DefaultListModel;
+import javax.swing.JComponent;
 import javax.swing.JFileChooser;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
+import javax.swing.JLayer;
 import javax.swing.JList;
 import javax.swing.JOptionPane;
 import javax.swing.JPanel;
@@ -127,6 +129,9 @@ public class Gui {
 		LanguageUtil.addListener(this::retranslateUi);
 		Themes.addListener((lookAndFeel, boxHighlightPainters) -> SwingUtilities.updateComponentTreeUI(this.getFrame()));
 
+		JLayer<JComponent> content = new JLayer<>((JComponent) this.mainWindow.getFrame().getContentPane());
+		content.setUI(new RotationLayerUI(2));
+		this.mainWindow.getFrame().setContentPane(content);
 		this.mainWindow.setVisible(true);
 	}
 
