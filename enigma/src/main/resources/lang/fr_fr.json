@@ -9,6 +9,7 @@
 	"mapping_format.srg_file": "Fichier SRG",
 	"mapping_format.proguard": "Proguard",
 	"mapping_format.recaf": "Recaf",
+	"mapping_format.mappingex": "Paragraph Delimited Mapping Extended",
 	"type.methods": "Méthodes",
 	"type.fields": "Champs",
 	"type.parameters": "Paramètres",

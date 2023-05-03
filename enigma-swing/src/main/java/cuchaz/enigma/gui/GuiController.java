@@ -143,6 +143,7 @@ public class GuiController implements ClientPacketHandler {
 				case "zip" -> this.openMappings(MappingFormat.ENIGMA_ZIP, path);
 				case "tiny" -> this.openMappings(MappingFormat.TINY_FILE, path);
 				case "tinyv2" -> this.openMappings(MappingFormat.TINY_V2, path);
+				case "pdme" -> this.openMappings(MappingFormat.MAPPINGEX, path);
 				default -> this.openMappings(MappingFormat.ENIGMA_FILE, path);
 			}
 		}

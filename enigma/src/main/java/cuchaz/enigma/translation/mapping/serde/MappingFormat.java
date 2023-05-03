@@ -5,6 +5,8 @@ import cuchaz.enigma.translation.mapping.EntryMapping;
 import cuchaz.enigma.translation.mapping.MappingDelta;
 import cuchaz.enigma.translation.mapping.serde.enigma.EnigmaMappingsReader;
 import cuchaz.enigma.translation.mapping.serde.enigma.EnigmaMappingsWriter;
+import cuchaz.enigma.translation.mapping.serde.mappingex.MappingExReader;
+import cuchaz.enigma.translation.mapping.serde.mappingex.MappingExWriter;
 import cuchaz.enigma.translation.mapping.serde.proguard.ProguardMappingsReader;
 import cuchaz.enigma.translation.mapping.serde.recaf.RecafMappingsReader;
 import cuchaz.enigma.translation.mapping.serde.recaf.RecafMappingsWriter;
@@ -24,6 +26,7 @@ public enum MappingFormat {
 	ENIGMA_DIRECTORY(EnigmaMappingsWriter.DIRECTORY, EnigmaMappingsReader.DIRECTORY),
 	ENIGMA_ZIP(EnigmaMappingsWriter.ZIP, EnigmaMappingsReader.ZIP),
 	TINY_V2(new TinyV2Writer("intermediary", "named"), new TinyV2Reader()),
+	MAPPINGEX(MappingExWriter.INSTANCE, MappingExReader.INSTANCE),
 	TINY_FILE(TinyMappingsWriter.INSTANCE, TinyMappingsReader.INSTANCE),
 	SRG_FILE(SrgMappingsWriter.INSTANCE, null),
 	PROGUARD(null, ProguardMappingsReader.INSTANCE),
@@ -74,6 +77,7 @@ public enum MappingFormat {
 				TINY_V2,
 				TINY_FILE,
 				ENIGMA_ZIP,
+				MAPPINGEX,
 				PROGUARD
 		};
 	}
@@ -84,6 +88,7 @@ public enum MappingFormat {
 				ENIGMA_FILE,
 				TINY_V2,
 				TINY_FILE,
+				MAPPINGEX,
 				ENIGMA_ZIP,
 				SRG_FILE
 		};

@@ -9,6 +9,7 @@
 	"mapping_format.srg_file": "SRG ファイル",
 	"mapping_format.proguard": "Proguard",
 	"mapping_format.recaf": "Recaf",
+	"mapping_format.mappingex": "Paragraph Delimited Mapping Extended",
 	"type.methods": "メソッド",
 	"type.fields": "フィールド",
 	"type.parameters": "パラメータ",

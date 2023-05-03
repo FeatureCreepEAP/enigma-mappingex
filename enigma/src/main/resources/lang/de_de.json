@@ -6,6 +6,8 @@
 	"menu.view.font": "Schriftarten...",
 	"menu.help.about.description": "Ein Tool zur Dekompilierung von Java-Code",
 	"menu.help.about.version": "Version: %s",
+	
+	"mapping_format.mappingex": "Paragraph Delimited Mapping Extended",
 
 	"popup_menu.editor_tab.close": "Schließen",
 	"popup_menu.editor_tab.close_all": "Alle schließen",

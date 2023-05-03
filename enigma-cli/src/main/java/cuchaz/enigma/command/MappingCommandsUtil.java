@@ -37,6 +37,9 @@ public final class MappingCommandsUtil {
 			if (type.equals("tinyv2")) {
 				format = MappingFormat.TINY_V2;
 			}
+			if (type.equals("pdme")) {
+				format = MappingFormat.MAPPINGEX;
+			}
 		}
 
 		if (format != null) {
