@@ -27,3 +27,12 @@ Pre-compiled jars can be found on the [Quilt maven](https://maven.quiltmc.org/re
 ### On the command line
 
 `java -cp enigma.jar cuchaz.enigma.command.Main`
+
+
+## Repository moved to GitHub
+
+Due to the closure of Pagure.io, as discussed here: https://discussion.fedoraproject.org/t/decommissioning-of-pagure-io-anticipated-by-flock-2026/181997, this project has been moved from Pagure to GitHub:
+
+- Old: https://pagure.io/FeatureCreep/enigma-mappingex
+- New: https://github.com/FeatureCreepEAP/enigma-mappingex
+
